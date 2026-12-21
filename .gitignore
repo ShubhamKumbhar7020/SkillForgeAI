@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+target/
+.env
+.env.*
+.classpath
+.project
+.settings/
+.vscode/
+*.log
+Thumbs.db
+.DS_Store
